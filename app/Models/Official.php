@@ -180,7 +180,7 @@ class Official extends Model
     }
 
     /**
-     * Hòa thượng ký chứng điệp: Tỳ Kheo và Tỳ Kheo Ni do HT. Thích Thiện Nhơn ký, các thọ giới còn lại do HT. Thích Thiện Pháp ký.
+     * Hòa thượng ký chứng điệp: Tỳ Kheo và Tỳ Kheo Ni do HT. Thích Thiện Nhơn ký, các thọ giới còn lại do HT. Thích Huệ Thông ký.
      * So sánh bỏ dấu, hoa thường và khoảng trắng nên "TỲ KHEO", "Tỳ Kheo " đều được nhận.
      */
     public function signedByThienNhon(): bool

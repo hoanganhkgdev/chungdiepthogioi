@@ -41,34 +41,6 @@
     letter-spacing: 0.02em;
 }
 
-/* ---------- Captcha ---------- */
-.captcha-box {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    margin-bottom: 0.5rem;
-}
-
-.captcha-box img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 0.5rem;
-    border: 1px solid rgb(0 148 68 / .3);
-}
-
-.captcha-refresh {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.25rem;
-    font-size: 0.8125rem;
-    color: #006b32;
-    cursor: pointer;
-}
-
-.captcha-refresh:hover {
-    text-decoration: underline;
-}
-
 /* ---------- Khung admin ---------- */
 .fi-body {
     background: #f6f8f7;

@@ -93,7 +93,7 @@
 										<li class="diachigioidan">Tại: <span class="text-1">{{ $o->diachigioidan }}</span></li>
 									</ul>
 									<ul id="ht-thien-nhon"><img width="180" src="/uploads/chu-ky-ht-thien-nhon.png"></ul>
-									<ul id="ht-thien-phap"><img width="180" src="/uploads/chu-ky-ht-thien-phap.png"></ul>
+									<ul id="ht-hue-thong"><img width="120" src="/images/chu-ky-ht-hue-thong.png"></ul>
 									<ul id="dong-moc"><img width="140" src="/uploads/con-dau.png"></ul>
 									<ul class="thong-tin-2">
 										<li class="capngay">Cấp ngày <span>{{ $o->ngay_cap }}</span> tháng <span>{{ $o->thang_cap }}</span> năm <span>{{ $o->nam_cap }}</span></li>
@@ -102,7 +102,7 @@
 										<li class="ht" id="ht">Hòa thượng THÍCH THIỆN NHƠN</li>
 										@else
 										<li class="banthuongtruc" id="banthuongtruc">TUN. BAN THƯỜNG TRỰC HĐTS GHPGVN </br> P. TRƯỞNG BAN TT BAN TĂNG SỰ TƯ</li>
-										<li class="ht" id="ht">Hòa thượng THÍCH THIỆN PHÁP</li>
+										<li class="ht" id="ht">Hòa thượng THÍCH HUỆ THÔNG</li>
 										@endif
 									</ul>
 								</ul>
@@ -169,11 +169,11 @@
     	display: none !important;
 	}
 
-	.card-right #ht-thien-phap {
+	.card-right #ht-hue-thong {
 		position: absolute;
     	padding: 0;
-    	margin-top: 40px;
-    	margin-left: 108px;
+    	margin-top: 32px;
+    	margin-left: 130px;
     	display: none !important;
 	}
 	.card-left .image-01 .img-2 {
@@ -363,11 +363,11 @@
     display: none
 }
 
-.card-right #ht-thien-phap {
+.card-right #ht-hue-thong {
 	position: absolute;
     padding: 0;
-    margin-top: 40px;
-    margin-left: 108px;
+    margin-top: 32px;
+    margin-left: 130px;
     display: none
 }
 .card-right .qrcode {
@@ -453,8 +453,8 @@
 <script>$(function () { window.print(); });</script>
 @endif
 <script>
-// Hòa thượng ký (tên và chức danh đã được dựng sẵn ở trên theo thọ giới): Tỳ Kheo, Tỳ Kheo Ni -> Thích Thiện Nhơn; còn lại -> Thích Thiện Pháp.
+// Hòa thượng ký (tên và chức danh đã được dựng sẵn ở trên theo thọ giới): Tỳ Kheo, Tỳ Kheo Ni -> Thích Thiện Nhơn; còn lại -> Thích Huệ Thông.
 $('#ht-thien-nhon').toggle({{ $o->signedByThienNhon() ? 'true' : 'false' }});
-$('#ht-thien-phap').toggle({{ $o->signedByThienNhon() ? 'false' : 'true' }});
+$('#ht-hue-thong').toggle({{ $o->signedByThienNhon() ? 'false' : 'true' }});
 </script>
 @endpush
